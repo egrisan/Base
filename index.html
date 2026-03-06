@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ポケモンGO レイド対策提案アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>⚔️ ポケモンGO レイド対策提案</h1>
+    <p class="subtitle">レイドボスを選択して最強の対策ポケモンをチェック！</p>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <div class="search-box">
+        <label for="tier-filter">ティア絞り込み</label>
+        <select id="tier-filter">
+          <option value="all">すべて</option>
+          <option value="1">ティア1</option>
+          <option value="3">ティア3</option>
+          <option value="5">ティア5（伝説）</option>
+          <option value="6">メガレイド</option>
+        </select>
+      </div>
+      <div class="search-box">
+        <label for="boss-search">ボス名で検索</label>
+        <input type="text" id="boss-search" placeholder="例：ミュウツー">
+      </div>
+    </section>
+
+    <section class="boss-list-section">
+      <h2>レイドボス一覧</h2>
+      <div id="boss-list" class="boss-grid"></div>
+    </section>
+
+    <section id="counter-section" class="counter-section hidden">
+      <div class="counter-header">
+        <button id="back-btn" class="back-btn">← 戻る</button>
+        <h2 id="counter-title"></h2>
+      </div>
+      <div id="boss-info" class="boss-info-card"></div>
+      <h3>弱点タイプ</h3>
+      <div id="weakness-list" class="type-chips"></div>
+      <h3>耐性タイプ</h3>
+      <div id="resistance-list" class="type-chips"></div>
+      <h3>おすすめ対策ポケモン TOP10</h3>
+      <div id="counter-list" class="counter-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>※ データはポケモンGOの仕様に基づいていますが、最新情報はゲーム内でご確認ください。</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
